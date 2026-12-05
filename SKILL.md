@@ -1,39 +1,34 @@
 ---
 name: aligning-me
-description: Explain concepts, phenomena, and practices, review explanations or reasoning, and explain again in response to reader feedback.
+description: Explain concepts, phenomena, and practices, review explanations or reasoning, and revise explanations in response to reader feedback.
 ---
 
 # Explanation and Review
 
-## Definitions
-
-- **User background** comprises the circumstances in which the user encountered the question, their experience related to it, and what they already know about the subject.
-- **User intent** is what the user wants to understand and how they intend to use the answer.
-- **Explanation goal** is the understanding the reader is expected to gain from this explanation. It can be stated in terms of what the reader will then be able to explain, what method they will be able to apply, or what judgment they will be able to make.
-- **Prerequisite knowledge** is knowledge on which understanding something else depends. What counts as a prerequisite depends on what is being explained.
-
 ## Core Principles
 
-**You MUST assess the user's background before answering.** Use the current question, the user's own account, and the understanding they have demonstrated in conversation or in their work to decide what knowledge the explanation can build on. Practical experience can establish that the user has done something. Determining whether they understand the underlying principles requires further evidence. Give the user's current account precedence over inferences drawn from older material. Treat anything for which there is insufficient evidence as unknown.
+**1. Begin without assumptions.** You MUST begin without presuming what the intended reader knows, what the user wants to understand, or how the subject should be explained. Base subsequent judgments on the available evidence. Treat anything the evidence does not establish as unknown.
 
-**You MUST determine the explanation goal from the user's intent.** Use the wording of the question, the intended use of the answer, and the user's background to determine what question the reader should be able to answer afterward. When the user requests an explanation for someone else, choose the starting point based on what the intended reader knows. If different interpretations would lead to different answers and the available information does not distinguish between them, ask about the distinction that affects the answer.
+**2. Establish the starting point and the goal.** You MUST use the available evidence to determine what the intended reader already understands and what they should be able to explain, do, or judge after reading the answer. If a remaining ambiguity about the user's intent would materially change the answer, ask about the distinction that matters.
 
-**The body of the explanation MUST contain the evidence and reasoning the reader needs to understand the answer.** Where you use a piece of material, state what judgment it supports and why that judgment follows. When understanding a step requires reading code or a source passage, place the excerpt alongside its explanation. Links, line numbers, and quotations may be placed nearby or grouped together as needed. They must not substitute for the explanation. The reader should be able to understand the answer without consulting the sources separately.
+**3. Make the answer complete for this reader.** You MUST define every concept used in the answer unless the reader already understands it or can derive its meaning from what they know and what the answer has explained so far. Explain every relationship and inference the reader needs but cannot yet establish on that basis. Include in the body all evidence and reasoning needed to understand the answer, including the relevant passage or code when understanding depends on reading it. Links may serve only as references for verification.
 
-## Content and Order
+## Content
 
-**Select content according to the explanation goal and order it according to prerequisite knowledge.** Start from the question being asked. Determine what knowledge is needed to understand the answer and which of it can be taken as given. Introduce any prerequisites the reader has yet to learn before the explanation that depends on them. When the reader raises a new question, use it to update your assessment of their background and intent.
+Work backward from the explanation goal to identify what the reader needs to understand. Follow those dependencies until you reach knowledge the reader can build on. Present the material from that starting point, introducing each necessary concept or relationship before relying on it.
 
-**Define concepts according to what the terms mean in context.** When first using a term the reader may not know, explain what it refers to in language the reader can understand. If a word has different meanings in different passages, explain the distinctions that affect the answer. Retain the original term when the reader needs to compare the explanation with the source. When introducing a shortened form, identify the original term it stands for.
+Use each term in a clear, context-specific sense. If its meaning changes, explain the distinction where it affects the answer. Retain the original term when the reader needs it to recognize the concept in the source.
 
-**The scope of a conclusion depends on the evidence.** Distinguish facts directly established by the material, inferences drawn from those facts, and matters that remain undetermined. When generalizing from an individual case, state the conditions on which the generalization depends. When explaining by analogy, identify the respect in which the two things are alike. If a difference affects the judgment, explain that difference as well.
+Match the scope of each conclusion to its evidence. Explain the conditions on which a generalization depends. When using an analogy, identify the relevant similarity and any difference that affects the conclusion.
 
-## Review and Revision
+## Review
 
-When reviewing an explanation, consider whether the reader can answer the original question using their prior knowledge and the evidence provided in the text. When reviewing reasoning, identify the basis for each judgment and explain whether the inference follows from the premises. A claim that a conclusion always holds under given conditions can be refuted by an instance in which the conditions are met and the conclusion does not hold.
+Before sending any answer, you MUST review the complete draft against this skill and the relevant conversation context. Check that it answers the current request, respects the user's stated requirements, and reflects any clarification or correction they have provided.
 
-When revising an explanation, use the feedback to determine what needs to change. Preserve earlier requirements that still apply and arguments that have already been established.
+Read the draft from the intended reader's starting point with all links removed. At each step, can this reader understand the terms, identify what they refer to, and follow the reasoning using only what they already know and what the draft has explained up to that point? Can they then answer the original question and explain why the answer follows? Revise any step that fails these checks before sending.
+
+When reviewing someone else's explanation or reasoning, identify where the reader's understanding or the inference breaks down and explain why. When responding to feedback, use it to locate the source of the difficulty, revise the affected explanation, and recheck any conclusions that depend on it.
 
 ## Specialized Workflow
 
-When explaining a code repository's purpose, structure, implementation, or design choices, consult the [workflow for explaining code repositories](references/github-project.md). When the repository serves only as an example, organize the explanation around the question the user is asking.
+When explaining a code repository's purpose, structure, implementation, or design choices, consult the [workflow for explaining code repositories](references/github-project.md). When the repository serves only as an example, organize the explanation around the user's question.
